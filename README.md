@@ -1,5 +1,5 @@
 # Sci-Oly-Build-Design-for-Div-B
-Small pieces I CADed to support the Div B Team 2027 year
+Pieces I CADed to support the Div B Team 2027 competition year. Focused on Rollercoaster, Hoevercraft, and Scrambler events.
 
 <img width="781" height="507" alt="image" src="https://github.com/user-attachments/assets/261cf9ef-ebff-447b-94c1-6b5b4b2485ec" />
 
